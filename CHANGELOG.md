@@ -1,3 +1,24 @@
+# 3.1.1
+
+## MISC
+
+- 757104b chore: align remaining Lufox references
+- a10c256 chore: complete the Lufox rebrand
+- f27ae99 fix: accept only the lufox-digital signing identity
+- 7adc8f3 chore: switch references to the lufox-digital organisation
+- 3977076 ci(codeql): run CodeQL through the shared workflow
+- cfb492d ci: sync with netresearch/.github templates
+- 4ffb559 ci: report the required checks for merge queue entries
+- d22aca9 fix(deps): update dependency magicsunday/xmlmapper to v4
+- 57a1117 fix(ci): ignore the test fixture that Betterleaks reports in history
+- 1d61ec0 ci: enrol in the netresearch/.github php-module template
+
+## Contributors
+
+- Sebastian Mendel
+
+The versions 1.1.2 to 3.1.0 are described on the [release pages](https://github.com/lufox-digital/sdk-api-universal-messenger/releases).
+
 # 1.1.1
 
 ## MISC
