@@ -12,6 +12,12 @@
       "matchManagers": ["github-actions"],
       "matchPackageNames": ["lufox-digital/**"],
       "pinDigests": false
+    },
+    {
+      "description": "Version 3 needs PHP 8.3, this library supports PHP 8.2. Remove this rule together with PHP 8.2.",
+      "matchManagers": ["composer"],
+      "matchPackageNames": ["magicsunday/jsonmapper"],
+      "allowedVersions": "<3"
     }
   ],
   "automerge": true,
